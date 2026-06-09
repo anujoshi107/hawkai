@@ -1,0 +1,111 @@
+<svg
+  width="420"
+  height="130"
+  viewBox="0 0 420 130"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <defs>
+    <!-- Dark Cosmic Blue Gradient -->
+    <radialGradient id="cosmicBlue" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="30%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="75%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+
+    <!-- Controlled Glow -->
+    <filter id="cosmicGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- EAGLE EYE -->
+  <g transform="translate(10, 40)" filter="url(#cosmicGlow)">
+    <!-- Upper blade eyelid (sharp & long) -->
+    <path
+      d="M0 30 L260 0 L330 4"
+      stroke="#020617"
+      stroke-width="12"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M0 30 L260 0 L330 4"
+      stroke="url(#cosmicBlue)"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+
+    <!-- Lower eyelid (heavy curve like ref) -->
+    <path
+      d="M0 30 Q170 95 350 32"
+      stroke="#020617"
+      stroke-width="12"
+      stroke-linecap="round"
+      fill="none"
+    />
+    <path
+      d="M0 30 Q170 95 350 32"
+      stroke="url(#cosmicBlue)"
+      stroke-width="4"
+      stroke-linecap="round"
+      fill="none"
+    />
+
+    <!-- Iris (slightly off-center like reference) -->
+    <circle
+      cx="175"
+      cy="40"
+      r="26"
+      fill="url(#cosmicBlue)"
+      stroke="#020617"
+      stroke-width="7"
+    />
+
+    <!-- Inner iris ring -->
+    <circle
+      cx="175"
+      cy="40"
+      r="16"
+      stroke="#7DD3FC"
+      stroke-width="2"
+      opacity="0.85"
+      fill="none"
+    />
+
+    <!-- Pupil -->
+    <circle
+      cx="175"
+      cy="40"
+      r="7"
+      fill="#020617"
+    />
+
+    <!-- Specular highlight -->
+    <circle
+      cx="168"
+      cy="33"
+      r="2"
+      fill="#E0F2FE"
+    />
+  </g>
+
+  <!-- HawkAI Text -->
+  <text
+    x="120"
+    y="115"
+    font-family="Inter, system-ui, -apple-system, sans-serif"
+    font-size="42"
+    font-weight="900"
+    letter-spacing="-1.8"
+    fill="url(#cosmicBlue)"
+    filter="url(#cosmicGlow)"
+  >
+    HawkAI
+  </text>
+</svg>
